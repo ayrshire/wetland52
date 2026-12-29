@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf9f3">
+<title>水鳥漫遊｜五十二甲濕地探險</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#explore" id="home">
+<svg viewBox="0 0 58 54" width="56" height="52" aria-hidden="true">
+<circle cx="35" cy="21" r="17" fill="#edb65e"/>
+<path fill="currentColor" d="M0 11 13 7C19 0 31 3 25 14Q15 26 30 22Q39 20 54 36L44 34L48 37Q9 37 19 17Q27 5 15 10Z"/>
+<path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M26 32 23 44M34 34 30 44M7 44H39M39 40H56M19 49H48M4 39H15"/>
+<path fill="#fffef8" d="M22 26Q28 19 46 33Q33 25 22 26"/><circle cx="17" cy="7" r="1" fill="white"/>
+</svg>水鳥漫遊</a>
+<nav aria-label="主選單">
+<button class="active" data-go="explore" data-i="map">探索地圖</button>
+<button data-go="catalog" data-i="book">水鳥圖鑑</button>
+<button data-go="guide" data-i="bino">濕地導覽</button>
+<button data-go="passport" data-i="journal">探險手帳</button>
+</nav>
+<div class="utilities"><button id="tally" data-go="passport" aria-label="我的鳥卡"></button>
+<button class="help" data-go="help" aria-label="遊戲說明">?</button></div>
+</div></header>
+<main>
+<section id="explore">
+<div class="scene">
+<img id="scenery" alt="五十二甲濕地遊戲地圖，遠處有民宿、田野，木棧道蜿蜒穿過池塘">
+<div class="place"><div class="location" data-i="pin">宜蘭縣・五結鄉</div>
+<h1>五十二甲濕地</h1></div>
+<div id="markers"></div>
+</div>
+<aside><div id="mission"></div><div id="summary"></div></aside>
+</section>
+<section id="catalog" class="wrap" hidden>
+<div class="split pagehead"><h2>水鳥圖鑑</h2><button class="outline" data-go="favs" data-i="heart">我的收藏</button></div>
+<div class="tools"><div class="heading"><span id="total" aria-live="polite"></span></div>
+<div class="search"><label data-i="search"><input id="query" type="search" aria-label="搜尋鳥名或特徵" placeholder="搜尋鳥名或特徵…"></label>
+<button class="outline" id="filters" data-i="filter">篩選</button></div></div>
+<div id="habitats"></div>
+<div id="grid" class="grid"></div>
+</section>
+<section id="passport" class="wrap" hidden></section></main>
+<footer hidden>五十二甲濕地 · 水鳥漫遊　<button id="credits">圖鑑說明與資料來源</button></footer>
+<dialog aria-labelledby="title"><div id="content"></div></dialog>
+<div role="status" id="toast"></div>
+<script src="app.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
